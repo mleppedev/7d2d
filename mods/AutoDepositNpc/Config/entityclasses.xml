@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+  <!--
+    Custom NPC for AutoDepositNpc.
+    This defines a new EntityTrader-derived class by extending Jen's trader class.
+
+    Spawn it with (admin):
+      spawnentity npcAutoDepositJen 1
+
+    Then the mod can be restricted to only this NPC via AllowedTraderEntityClassName.
+  -->
+  <append xpath="/entity_classes">
+    <entity_class name="npcAutoDepositJen" extends="traderJen" id="6000">
+      <property name="EntityName" value="Jen Depósito" />
+    </entity_class>
+  </append>
+</configs>

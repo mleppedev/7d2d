@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AssemblyName>AutoDepositNpc</AssemblyName>
+
+    <!-- Override these when building on another machine: -->
+    <GameManagedDir Condition="'$(GameManagedDir)'==''">D:\SteamLibrary\steamapps\common\7 Days To Die\7DaysToDie_Data\Managed</GameManagedDir>
+    <ModOutputDir Condition="'$(ModOutputDir)'==''">$(MSBuildThisFileDirectory)..\Dlls</ModOutputDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(GameManagedDir)\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameManagedDir)\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameManagedDir)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Ships 0Harmony.dll alongside the mod DLL -->
+    <PackageReference Include="Lib.Harmony" Version="2.3.2" />
+  </ItemGroup>
+
+  <Target Name="CopyBuiltDllToModFolder" AfterTargets="Build">
+    <MakeDir Directories="$(ModOutputDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModOutputDir)" />
+    <Copy SourceFiles="$(TargetDir)0Harmony.dll" DestinationFolder="$(ModOutputDir)" Condition="Exists('$(TargetDir)0Harmony.dll')" />
+  </Target>
+</Project>

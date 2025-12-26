@@ -1,0 +1,32 @@
+# .NET / C#
+**/bin/
+**/obj/
+**/*.user
+**/*.suo
+**/*.userosscache
+**/*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Rider / JetBrains
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# NuGet
+**/packages/
+**/*.nupkg
+
+# Build artifacts / logs
+**/*.log
+
+# 7D2D mod outputs (we version source, not compiled DLLs)
+mods/**/Dlls/
+
+# Optional local game folder copies (if you keep one under repo)
+Game/
+7DaysToDie/

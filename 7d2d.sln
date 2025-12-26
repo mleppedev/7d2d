@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{07C2787E-EAC7-C090-1BA3-A61EC2A24D84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsmInspector", "tools\AsmInspector\AsmInspector.csproj", "{51F244D6-3ED7-B975-8D04-D45AD7F70313}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51F244D6-3ED7-B975-8D04-D45AD7F70313}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51F244D6-3ED7-B975-8D04-D45AD7F70313}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51F244D6-3ED7-B975-8D04-D45AD7F70313}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51F244D6-3ED7-B975-8D04-D45AD7F70313}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{51F244D6-3ED7-B975-8D04-D45AD7F70313} = {07C2787E-EAC7-C090-1BA3-A61EC2A24D84}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {557959D1-20EC-42CA-B8DB-9DD7E18DA0D8}
+	EndGlobalSection
+EndGlobal
